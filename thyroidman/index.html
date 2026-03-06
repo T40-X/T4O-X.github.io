@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="THYROIDMAN คลินิกเฉพาะทางด้านต่อมไทรอยด์ ดูแลโดย Dr. John Doe ผู้เชี่ยวชาญด้านต่อมไทรอยด์โดยตรง บริการตรวจเลือด อัลตราซาวด์ไทรอยด์ และรักษาด้วยยาอย่างครบครัน">
+    <title>THYROIDMAN | คลินิกเฉพาะทางต่อมไทรอยด์</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- =============================== PRELOADER =============================== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <img src="Newimage/Logo.jpg" alt="THYROIDMAN Loading" class="preloader-logo">
+            <div class="loader-spinner"></div>
+            <p>กำลังโหลดข้อมูล...</p>
+        </div>
+    </div>
+
+    <!-- =============================== NAVBAR =============================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="logo">
+                <img src="Newimage/Logo.jpg" alt="THYROIDMAN Logo" style="height: 44px; border-radius: 50%;">
+                <span>THYROID<strong>MAN</strong> คลินิก</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services">บริการ</a></li>
+                <li><a href="#about-thyroid">โรคไทรอยด์</a></li>
+                <li><a href="#doctor">แพทย์ผู้เชี่ยวชาญ</a></li>
+                <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+                <li><a href="#contact" class="btn-nav-cta">นัดหมาย</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- =============================== HERO CSS-ONLY =============================== -->
+    <section id="home" class="hero hero-css-only">
+        <div class="hero-bg-fx">
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+            <div class="grid-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text reveal">
+                <div class="eyebrow-tag">
+                    <span class="material-icons-outlined">verified</span>&nbsp;คลินิกเฉพาะทางต่อมไทรอยด์
+                </div>
+                <h1>ดูแลต่อมไทรอยด์<br>ของคุณให้ถูกต้อง<br><em>ตั้งแต่ครั้งแรก</em></h1>
+                <p>วินิจฉัยและรักษาอย่างตรงจุด โดย นพ. ธัญวัจน์ ศาสนเกียรติกุล แพทย์เฉพาะทางด้านโรคต่อมไทรอยด์</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn-primary" id="hero-cta-btn">นัดหมายตรวจวันนี้</a>
+                    <a href="#services" class="btn-ghost" id="hero-services-btn">ดูบริการทั้งหมด</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="material-icons-outlined">keyboard_arrow_down</span>
+        </div>
+    </section>
+
+    <!-- =============================== POST SHOW SLIDER =============================== -->
+    <section id="updates" class="post-slider-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">อัปเดตจากคลินิก</span>
+                <h2>สาระน่ารู้ & ประชาสัมพันธ์</h2>
+                <p>ข่าวสารและข้อมูลสุขภาพจากไทรอยด์แมนคลินิก</p>
+            </div>
+
+            <div class="post-carousel-wrap reveal" style="--delay: 0.2s">
+                <div class="hero-slider" id="heroSlider"> <!-- reused JS logic -->
+                    <div class="slide active">
+                        <img src="Newimage/bg1.jpg" alt="คลินิกไทรอยด์แมน ตรวจไทรอยด์">
+                    </div>
+                    <div class="slide">
+                        <img src="Newimage/bg2.jpg" alt="นพ. ธัญวัจน์ ศาสนเกียรติกุล">
+                    </div>
+                    <div class="slide">
+                        <img src="Newimage/bg3.jpg" alt="บริการอัลตราซาวด์ไทรอยด์">
+                    </div>
+                    <div class="slide">
+                        <img src="Newimage/bg4.jpg" alt="ปรึกษาและรักษาโรคไทรอยด์">
+                    </div>
+                </div>
+
+                <button class="slider-btn prev-btn" id="prevSlide" aria-label="Previous slide">
+                    <span class="material-icons-outlined">chevron_left</span>
+                </button>
+                <button class="slider-btn next-btn" id="nextSlide" aria-label="Next slide">
+                    <span class="material-icons-outlined">chevron_right</span>
+                </button>
+
+                <div class="slider-dots" id="sliderDots">
+                    <div class="dot active" data-index="0"></div>
+                    <div class="dot" data-index="1"></div>
+                    <div class="dot" data-index="2"></div>
+                    <div class="dot" data-index="3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">บริการของเรา</span>
+                <h2>ครบครันทุกขั้นตอน<br>ในที่เดียว</h2>
+                <p>เราออกแบบกระบวนการดูแลที่ครอบคลุมตั้งแต่การตรวจวินิจฉัยจนถึงการรักษาและติดตามผล</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal" style="--delay: 0.1s" id="service-blood">
+                    <div class="service-card-inner">
+                        <div class="service-icon-wrap">
+                            <span class="material-icons-outlined">biotech</span>
+                        </div>
+                        <div class="service-num">01</div>
+                        <h3>ตรวจเลือด<br>Lab Thyroid</h3>
+                        <p>ตรวจระดับฮอร์โมน TSH, FT3, FT4, Anti-TPO, Anti-Tg
+                            เพื่อวิเคราะห์การทำงานของต่อมไทรอยด์อย่างแม่นยำ ทราบผลรวดเร็ว</p>
+                        <ul class="service-list">
+                            <li><span class="material-icons-outlined">check</span>TSH / Free T3 / Free T4</li>
+                            <li><span class="material-icons-outlined">check</span>Anti-TPO / Anti-Tg</li>
+                            <li><span class="material-icons-outlined">check</span>Thyroglobulin (Tg)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card featured reveal" style="--delay: 0.2s" id="service-ultrasound">
+                    <div class="service-card-inner">
+                        <div class="service-img-wrap">
+                            <img src="images/ultrasound.png" alt="อัลตราซาวด์ไทรอยด์">
+                        </div>
+                        <div class="service-icon-wrap">
+                            <span class="material-icons-outlined">monitor_heart</span>
+                        </div>
+                        <div class="service-num">02</div>
+                        <h3>อัลตราซาวด์<br>Thyroid Ultrasound</h3>
+                        <p>ใช้เครื่องอัลตราซาวด์ความละเอียดสูง ตรวจขนาดต่อมไทรอยด์ วิเคราะห์ก้อน (Nodule)
+                            และประเมินความเสี่ยงอย่างแม่นยำ</p>
+                        <ul class="service-list">
+                            <li><span class="material-icons-outlined">check</span>ตรวจขนาดและรูปร่างต่อมไทรอยด์</li>
+                            <li><span class="material-icons-outlined">check</span>ประเมินก้อน (Nodule) ด้วย TI-RADS
+                            </li>
+                            <li><span class="material-icons-outlined">check</span>ดูการไหลเวียนเลือด (Doppler)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card reveal" style="--delay: 0.3s" id="service-medicine">
+                    <div class="service-card-inner">
+                        <div class="service-icon-wrap">
+                            <span class="material-icons-outlined">medication</span>
+                        </div>
+                        <div class="service-num">03</div>
+                        <h3>ปรับยาและ<br>ติดตามผล</h3>
+                        <p>วางแผนการรักษาเฉพาะบุคคล ปรับยาให้เหมาะสมกับร่างกายของคุณ พร้อมนัดติดตามผลอย่างต่อเนื่อง
+                        </p>
+                        <ul class="service-list">
+                            <li><span class="material-icons-outlined">check</span>Levothyroxine / Methimazole</li>
+                            <li><span class="material-icons-outlined">check</span>วางแผนการรักษาเฉพาะบุคคล</li>
+                            <li><span class="material-icons-outlined">check</span>ติดตามผลต่อเนื่องไม่ทิ้งผู้ป่วย
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================== ABOUT THYROID =============================== -->
+    <section id="about-thyroid" class="about-thyroid">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">ทำความรู้จักโรคไทรอยด์</span>
+                <h2>ต่อมไทรอยด์ทำงาน<br>อย่างไร?</h2>
+                <p>ต่อมไทรอยด์เป็นต่อมขนาดเล็กรูปผีเสื้อที่คอ ทำหน้าที่ผลิตฮอร์โมนที่ควบคุมเกือบทุกระบบในร่างกาย</p>
+            </div>
+            <div class="thyroid-grid">
+                <div class="thyroid-card reveal" style="--delay: 0.0s" id="thyroid-hyperthyroid">
+                    <div class="thyroid-card-top">
+                        <span class="material-icons-outlined thyroid-icon">local_fire_department</span>
+                        <h3>ไทรอยด์เป็นพิษ<br><small>(Hyperthyroidism)</small></h3>
+                    </div>
+                    <p>ต่อมไทรอยด์ทำงานมากเกินไป ผลิตฮอร์โมนมากเกิน ทำให้เกิดอาการ</p>
+                    <ul class="symptom-list">
+                        <li>ใจสั่น หัวใจเต้นเร็ว</li>
+                        <li>น้ำหนักลดโดยไม่ได้ลด</li>
+                        <li>มือสั่น หงุดหงิดง่าย</li>
+                        <li>เหนื่อยง่าย อ่อนเพลีย</li>
+                        <li>ตาโปน (Graves' Disease)</li>
+                    </ul>
+                </div>
+                <div class="thyroid-card reveal" style="--delay: 0.15s" id="thyroid-hypothyroid">
+                    <div class="thyroid-card-top">
+                        <span class="material-icons-outlined thyroid-icon">ac_unit</span>
+                        <h3>ไทรอยด์ต่ำ<br><small>(Hypothyroidism)</small></h3>
+                    </div>
+                    <p>ต่อมไทรอยด์ทำงานน้อยเกินไป ผลิตฮอร์โมนไม่เพียงพอ ทำให้เกิดอาการ</p>
+                    <ul class="symptom-list">
+                        <li>เหนื่อยง่าย ง่วงนอนมาก</li>
+                        <li>น้ำหนักขึ้นง่ายผิดปกติ</li>
+                        <li>ผิวแห้ง ผมร่วง</li>
+                        <li>หนาวง่าย สมาธิสั้น</li>
+                        <li>อารมณ์แปรปรวน ซึมเศร้า</li>
+                    </ul>
+                </div>
+                <div class="thyroid-card reveal" style="--delay: 0.3s" id="thyroid-nodule">
+                    <div class="thyroid-card-top">
+                        <span class="material-icons-outlined thyroid-icon">bubble_chart</span>
+                        <h3>ก้อนที่ไทรอยด์<br><small>(Thyroid Nodule)</small></h3>
+                    </div>
+                    <p>ก้อนเนื้อที่งอกในต่อมไทรอยด์ ส่วนใหญ่ไม่ร้ายแรง แต่ต้องติดตามดูแล</p>
+                    <ul class="symptom-list">
+                        <li>คลำเจอก้อนที่คอ</li>
+                        <li>กลืนลำบาก หายใจแน่น</li>
+                        <li>เสียงแหบ</li>
+                        <li>ต่อมน้ำเหลืองโต</li>
+                        <li>ต้องประเมินด้วย Ultrasound</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="warning-box reveal">
+                <span class="material-icons-outlined">info</span>
+                <p><strong>หมายเหตุสำคัญ:</strong> อาการเหล่านี้อาจทับซ้อนกับโรคอื่น
+                    การตรวจวินิจฉัยอย่างถูกต้องโดยแพทย์เป็นสิ่งสำคัญที่สุด หากคุณมีความสังสัย
+                    ควรพบแพทย์เพื่อตรวจเลือดและอัลตราซาวด์เพื่อความแน่ใจ</p>
+            </div>
+
+            <!-- Quiz Section -->
+            <div class="assessment-box reveal" style="--delay: 0.2s">
+                <div class="quiz-header">
+                    <h3><span class="material-icons-outlined">assignment</span> แบบประเมินความเสี่ยงโรคไทรอยด์เบื้องต้น
+                    </h3>
+                    <p>ลองตอบคำถาม 5 ข้อ เพื่อเช็คว่าคุณมีความเสี่ยงหรือไม่</p>
+                </div>
+                <div class="quiz-container" id="quizContainer">
+                    <form id="thyroidQuizForm">
+                        <div class="quiz-question">
+                            <p><strong>1.</strong> คุณมีอาการใจสั่น มือสั่น หรือหัวใจเต้นผิดปกติบ่อยครั้งหรือไม่?</p>
+                            <label><input type="radio" name="q1" value="yes"> ใช่ อาการชัดเจน</label>
+                            <label><input type="radio" name="q1" value="no"> ไม่เลย หรือนานๆ ที</label>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>2.</strong> น้ำหนักตัวของคุณเปลี่ยนแปลงอย่างรวดเร็ว (ลดลงหรือเพิ่มขึ้น)
+                                โดยไม่ได้ตั้งใจหรือไม่?</p>
+                            <label><input type="radio" name="q2" value="yes"> ใช่ วูบวาบมาก</label>
+                            <label><input type="radio" name="q2" value="no"> ไม่ ปกติดี</label>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>3.</strong> เหนื่อยง่ายกว่าปกติ อ่อนเพลีย หรือรู้สึกง่วงนอนตลอดเวลาหรือไม่?</p>
+                            <label><input type="radio" name="q3" value="yes"> ใช่ เป็นประจำ</label>
+                            <label><input type="radio" name="q3" value="no"> ไม่ ปกติดี</label>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>4.</strong> คลำพบก้อนที่บริเวณลำคอด้านหน้า หรือรู้สึกกลืนอาหารลำบากหรือไม่?</p>
+                            <label><input type="radio" name="q4" value="yes"> ใช่ รู้สึกได้</label>
+                            <label><input type="radio" name="q4" value="no"> ไม่พบก้อนใดๆ</label>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>5.</strong> คุณรู้สึกหงุดหงิดง่าย อารมณ์แปรปรวน หรือนอนไม่ค่อยหลับหรือไม่?</p>
+                            <label><input type="radio" name="q5" value="yes"> ใช่ บ่อยมาก</label>
+                            <label><input type="radio" name="q5" value="no"> ไม่ ปกติดี</label>
+                        </div>
+                        <button type="button" class="btn-primary" id="btnScoreQuiz"
+                            style="margin-top: 1rem; width: 100%;">ประเมินผล</button>
+                    </form>
+                </div>
+                <!-- Quiz Result -->
+                <div class="quiz-result" id="quizResult" style="display: none;">
+                    <h4 id="quizResultTitle"></h4>
+                    <p id="quizResultDesc"></p>
+                    <button type="button" class="btn-ghost" id="btnRestartQuiz"
+                        style="margin-top: 1rem;">ทำแบบประเมินอีกครั้ง</button>
+                    <a href="#contact" class="btn-primary" style="margin-top: 1rem;">นัดหมายปรึกษาคลินิก</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =============================== DOCTOR =============================== -->
+    <section id="doctor" class="doctor-section">
+        <div class="container">
+            <div class="doctor-inner">
+                <div class="doctor-photo-wrap reveal">
+                    <div class="doctor-photo"
+                        style="background: #fff; display: flex; align-items: center; justify-content: center; padding-top: 2rem;">
+                        <img src="Newimage/bg2.jpg" alt="นพ. ธัญวัจน์ ศาสนเกียรติกุล"
+                            style="height: auto; max-width: 100%; object-fit: contain;">
+                    </div>
+                    <div class="doctor-cert-badge">
+                        <span class="material-icons-outlined">military_tech</span>
+                        <span>แพทย์เฉพาะทาง<br>ต่อมไทรอยด์</span>
+                    </div>
+                </div>
+                <div class="doctor-info reveal" style="--delay: 0.2s">
+                    <span class="section-tag">แพทย์ผู้เชี่ยวชาญ</span>
+                    <h2>นพ. ธัญวัจน์ ศาสนเกียรติกุล</h2>
+                    <p class="doctor-title">Thanyawat Sasanakietkul, M.D. | แพทย์เฉพาะทางโรคต่อมไทรอยด์และต่อมไร้ท่อ
+                    </p>
+                    <p class="doctor-bio">ด้วยประสบการณ์กว่า 10 ปีในสาขาต่อมไร้ท่อ (Endocrinology) นพ. ธัญวัจน์
+                        ศาสนเกียรติกุล
+                        ได้รักษาผู้ป่วยโรคต่อมไทรอยด์มาแล้วมากมาย โดยยึดหลักการรักษาเฉพาะบุคคล (Personalized
+                        Medicine) และการสื่อสารที่ชัดเจนเข้าใจง่ายกับผู้ป่วยทุกคน</p>
+                    <div class="doctor-credentials">
+                        <div class="cred-item">
+                            <span class="material-icons-outlined">school</span>
+                            <div>
+                                <strong>วุฒิการศึกษา</strong>
+                                <p>แพทยศาสตรบัณฑิต จุฬาลงกรณ์มหาวิทยาลัย<br>อนุสาขาต่อมไร้ท่อ คณะแพทยศาสตร์
+                                    รามาธิบดี
+                                </p>
+                            </div>
+                        </div>
+                        <div class="cred-item">
+                            <span class="material-icons-outlined">workspace_premium</span>
+                            <div>
+                                <strong>ความเชี่ยวชาญ</strong>
+                                <p>บริการตรวจ วินิจฉัย รักษาโรคไทรอยด์ทุกชนิด<br>ปรึกษาและการรักษาด้วยการผ่าตัด</p>
+                            </div>
+                        </div>
+                        <div class="cred-item">
+                            <span class="material-icons-outlined">translate</span>
+                            <div>
+                                <strong>การสื่อสาร</strong>
+                                <p>สามารถให้คำปรึกษาภาษาไทยและภาษาอังกฤษ<br>ด้วยความเป็นมิตรและชัดเจน</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================== FAQ =============================== -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">คำถามที่พบบ่อย</span>
+                <h2>มีข้อสงสัยเกี่ยวกับ<br>โรคไทรอยด์?</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal" style="--delay: 0.05s">
+                    <button class="faq-q" id="faq-q1">
+                        <span>โรคไทรอยด์รักษาหายขาดได้ไหม?</span>
+                        <span class="material-icons-outlined faq-icon">add</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>ขึ้นอยู่กับชนิดของโรค ไทรอยด์เป็นพิษจาก Graves' disease บางรายหายขาดหลังรักษาด้วยยานาน
+                            1-2 ปี
+                            บางรายต้องรักษาด้วย Radioactive Iodine หรือผ่าตัด
+                            ขณะที่ไทรอยด์ต่ำส่วนใหญ่ต้องกินยาระยะยาว
+                            แต่ชีวิตดำเนินได้ปกติอย่างสมบูรณ์</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="--delay: 0.1s">
+                    <button class="faq-q" id="faq-q2">
+                        <span>ต้องเตรียมตัวอย่างไรก่อนมาตรวจเลือด?</span>
+                        <span class="material-icons-outlined faq-icon">add</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>การตรวจฮอร์โมนไทรอยด์พื้นฐาน (TSH, FT3, FT4) ไม่จำเป็นต้องงดอาหาร สามารถมาตรวจได้ทุกเวลา
+                            อย่างไรก็ตาม ควรแจ้งแพทย์หากคุณกินยาไทรอยด์อยู่ เพราะควรเจาะเลือดก่อนกินยาเช้า
+                            เพื่อให้ผลแม่นยำที่สุด</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="--delay: 0.15s">
+                    <button class="faq-q" id="faq-q3">
+                        <span>อัลตราซาวด์ไทรอยด์เจ็บไหม ใช้เวลานานแค่ไหน?</span>
+                        <span class="material-icons-outlined faq-icon">add</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>ไม่เจ็บปวดเลยครับ/ค่ะ การทำอัลตราซาวด์ไทรอยด์เป็นการตรวจที่ไม่มีการสัมผัสรังสี
+                            แพทย์จะใช้หัวตรวจวางที่คอเพียงเบาๆ ใช้เวลาประมาณ 10-15 นาที
+                            หากพบก้อนน่าสงสัยอาจใช้เวลาเพิ่มเล็กน้อยเพื่อบันทึกภาพ</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="--delay: 0.2s">
+                    <button class="faq-q" id="faq-q4">
+                        <span>ถ้ามีก้อนที่ไทรอยด์แสดงว่าเป็นมะเร็งไหม?</span>
+                        <span class="material-icons-outlined faq-icon">add</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>ไม่เสมอไปครับ/ค่ะ ก้อนไทรอยด์ (Thyroid Nodule) มากกว่า 90-95%
+                            เป็นก้อนเนื้อธรรมดาที่ไม่ใช่มะเร็ง แพทย์จะประเมินความเสี่ยงด้วยระบบ TI-RADS
+                            ผ่านอัลตราซาวด์
+                            และอาจส่งตรวจเพิ่มเติมด้วยการเจาะชิ้นเนื้อ (FNA) หากมีความเสี่ยงสูง</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="--delay: 0.25s">
+                    <button class="faq-q" id="faq-q5">
+                        <span>หญิงตั้งครรภ์เป็นไทรอยด์ รักษาได้ไหม?</span>
+                        <span class="material-icons-outlined faq-icon">add</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>สำคัญมากที่ต้องรักษาครับ/ค่ะ เนื่องจากฮอร์โมนไทรอยด์มีความสำคัญต่อพัฒนาการสมองทารกในครรภ์
+                            แพทย์จะปรับการรักษาให้เหมาะสมและปลอดภัยสำหรับแม่และเด็ก ขอให้รีบพบแพทย์โดยเร็ว</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal" style="--delay: 0.3s">
+                    <button class="faq-q" id="faq-q6">
+                        <span>ควรมาพบแพทย์เมื่อไหร่?</span>
+                        <span class="material-icons-outlined faq-icon">add</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>ควรมาพบแพทย์หาก: (1) คลำเจอก้อนที่คอ, (2) ใจสั่น หัวใจเต้นผิดปกติ, (3)
+                            น้ำหนักเพิ่มหรือลดโดยไม่ทราบสาเหตุ, (4) เหนื่อยอ่อนเพลียมากผิดปกติ, (5)
+                            มีประวัติครอบครัวเป็นโรคไทรอยด์ หรือ (6)
+                            ยังไม่ตรวจเลยทั้งที่อยากรู้ว่าตัวเองเป็นหรือเปล่า
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================== CONTACT =============================== -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-inner">
+                <div class="contact-info reveal">
+                    <span class="section-tag">ติดต่อเรา</span>
+                    <h2>พร้อมดูแลคุณ<br>ทุกวัน</h2>
+                    <p>สอบถามหรือนัดหมายล่วงหน้าได้ทุกช่องทาง ทีมงานของเราพร้อมตอบทุกคำถาม</p>
+                    <div class="contact-details">
+                        <div class="contact-item" id="contact-address">
+                            <div class="contact-icon"><span class="material-icons-outlined">location_on</span></div>
+                            <div>
+                                <strong>ที่อยู่</strong>
+                                <p>856 โครงการ altitude prove พระราม 9<br>ถนนรามคำแหง เขตสวนหลวง กรุงเทพมหานคร 10250
+                                </p>
+                            </div>
+                        </div>
+                        <div class="contact-item" id="contact-phone">
+                            <div class="contact-icon"><span class="material-icons-outlined">phone</span></div>
+                            <div>
+                                <strong>ติดต่อเรา</strong>
+                                <p>โทร: 094-952-3249<br>LINE Official: @thyroidman<br>Email:
+                                    thyroidmanclinic@gmail.com
+                                </p>
+                            </div>
+                        </div>
+                        <div class="contact-item" id="contact-hours">
+                            <div class="contact-icon"><span class="material-icons-outlined">schedule</span></div>
+                            <div>
+                                <strong>เวลาทำการ</strong>
+                                <p>กรุณาติดต่อนัดหมายล่วงหน้า</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap reveal" style="--delay: 0.2s">
+                    <form class="contact-form" id="contactForm">
+                        <h3>นัดหมายล่วงหน้า</h3>
+                        <div class="form-group">
+                            <label for="name">ชื่อ-นามสกุล</label>
+                            <input type="text" id="name" name="name" placeholder="กรอกชื่อ-นามสกุล" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">เบอร์โทรศัพท์</label>
+                                <input type="tel" id="phone" name="phone" placeholder="0XX-XXX-XXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">บริการที่สนใจ</label>
+                                <select id="service" name="service">
+                                    <option value="">-- เลือกบริการ --</option>
+                                    <option value="blood">ตรวจเลือด (Lab Thyroid)</option>
+                                    <option value="ultrasound">อัลตราซาวด์ไทรอยด์</option>
+                                    <option value="followup">ปรึกษาและปรับยา</option>
+                                    <option value="all">ตรวจเบื้องต้นทั้งหมด</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">ข้อความเพิ่มเติม (ไม่บังคับ)</label>
+                            <textarea id="message" name="message" placeholder="อาการที่มีหรือคำถามเพิ่มเติม..."
+                                rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full" id="form-submit-btn">ส่งคำขอนัดหมาย</button>
+                        <p class="form-note">หลังส่งแบบฟอร์ม เจ้าหน้าที่จะติดต่อกลับภายใน 24 ชม.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================== FOOTER =============================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo logo-white">
+                        <img src="Newimage/Logo.jpg" alt="THYROIDMAN Logo" style="height: 44px; border-radius: 50%;">
+                        <span>THYROID<strong>MAN</strong> คลินิก</span>
+                    </a>
+                    <p>คลินิกเฉพาะทางด้านต่อมไทรอยด์
+                        ดูแลโดยแพทย์ผู้เชี่ยวชาญ<br>วินิจฉัยและรักษาอย่างตรงจุด</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>เมนูหลัก</h4>
+                    <ul>
+                        <li><a href="#services">บริการของเรา</a></li>
+                        <li><a href="#about-thyroid">ทำความรู้จักโรคไทรอยด์</a></li>
+                        <li><a href="#doctor">แพทย์ผู้เชี่ยวชาญ</a></li>
+                        <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+                    </ul>
+                </div>
+                <div class="footer-nav">
+                    <h4>ติดต่อเรา</h4>
+                    <ul>
+                        <li><a href="tel:0949523249">โทร: 094-952-3249</a></li>
+                        <li><a href="https://liff.line.me/1645278921-kWRPP32q/?accountId=thyroidman"
+                                target="_blank">LINE: @thyroidman</a></li>
+                        <li><a href="https://www.facebook.com/TRMThyroidmanClinic/" target="_blank">Facebook:
+                                ไทรอยด์แมน
+                                คลินิก</a></li>
+                        <li><a href="#contact">นัดหมายออนไลน์</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 THYROIDMAN Clinic. All Rights Reserved.</p>
+                <p>ข้อมูลในเว็บไซต์นี้มีไว้เพื่อให้ข้อมูลด้านสุขภาพเบื้องต้นเท่านั้น ไม่ใช่การวินิจฉัยทางการแพทย์
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
